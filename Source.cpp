@@ -830,23 +830,23 @@ public:
     }
 };
 
-class bstflight : public flightindex { 
+class bstflight : public flightindex {
 public:
     bstflight() : flightindex(false) {}
 };
 
-class avlflight : public flightindex { 
+class avlflight : public flightindex {
 public:
     avlflight() : flightindex(true) {}
 };
 
-// Module 6: AIRSPACE NETWORK 
+// Module 6: AIRSPACE NETWORK
 
-struct edgenode { 
+struct edgenode {
     int arrivalzone, corridortime; edgenode* following;
 };
 
-class spacegraph { 
+class spacegraph {
 private:
     int room, zonecount; word* sectorlabels; bool* stripflags, * emergencyflags; edgenode** connections;
     int** weightmatrix;
