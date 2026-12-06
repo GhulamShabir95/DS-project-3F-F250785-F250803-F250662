@@ -1623,7 +1623,7 @@ public:
         }
         return sectorgraph.countzones() > 0;
     }
-    int importscenario(word filepath, scenarioevent*& sectorgraph) {
+    int importscenario(word filepath, scenarioevent*& scenarios) {
         scenarios = nullptr; ifstream stream(filepath.characters());
         if (!stream) {
             cout << "Notice / " << filepath << " not found. No flights will spawn.\n";
